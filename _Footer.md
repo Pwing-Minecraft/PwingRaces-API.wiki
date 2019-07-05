@@ -1,1 +1,0 @@
-<a href="https://discord.gg/jn2GAjz" rel="some text">![Discord](https://vignette.wikia.nocookie.net/pwing-races/images/a/aa/521a9d9f42e19626151d17f1b6a38bb4d6c9f1d6.png/revision/latest/scale-to-width-down/544?cb=20190512033316)</a>
