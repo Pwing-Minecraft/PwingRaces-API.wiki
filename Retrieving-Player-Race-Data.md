@@ -6,7 +6,10 @@ Here is a code example below printing the player's active race
 ```java
 RaceManager raceManager = PwingRacesAPI.getRaceManager();
 RacePlayer racePlayer = raceManager.getRacePlayer(offlinePlayer);
-System.out.println("Active race is: " + racePlayer.getActiveRace().getName());
+Optional<Race> race = racePlayer.getRace();
+if (race.isPresent()) {
+    System.out.println("Active race is: " + racePlayer.getActiveRace().getName());
+}
 ```
 
 ## [RaceData](https://github.com/Pwing-Minecraft/PwingRaces-API/blob/master/src/main/java/net/pwing/races/api/race/RaceData.java)
@@ -16,7 +19,7 @@ Here is a code example checking if the player's active race is unlocked
 ```java
 RaceManager raceManager = PwingRacesAPI.getRaceManager();
 RacePlayer racePlayer = raceManager.getRacePlayer(offlinePlayer);
-RaceData raceData = racePlayer.getRaceData(racePlayer.getActiveRace());
+RaceData raceData = racePlayer.getRaceData(racePlayer.getRace().get());
 if (!raceData.isUnlocked()) {
     System.out.println("Race is not unlocked!");
     return;
