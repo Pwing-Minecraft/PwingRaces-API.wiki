@@ -38,7 +38,7 @@ Some of the methods in this class aren't publicly available, but the point is de
 To register your attribute, here is how you would do that:
 ```java
 RaceAttributeManager attributeManager = PwingRacesAPI.getAttributeManager();
-attributeManager.getAttributeEffects.put("max-mana", new ManaAttribute(plugin, "max-mana"));
+attributeManager.getAttributeEffects().put("max-mana", new ManaAttribute(plugin, "max-mana"));
 ```
 
 And now to utilise it, here is an example in the config:
